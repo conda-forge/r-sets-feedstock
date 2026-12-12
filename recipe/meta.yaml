@@ -3,7 +3,7 @@
 
 package:
   name: r-sets
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5ca469218f9679f2372e33e56f781b52947ccbedf730b91a2d3a572993c024f4
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
